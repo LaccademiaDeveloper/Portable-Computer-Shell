@@ -11,13 +11,6 @@ Files:
 * [cover.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/cover.stl) - The lid of the shell, with an opening for a connector
 * [assembled.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/assembled.stl) - A preview of all the plates assembled
 
-Handle variants of the above:
-* [top_h.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/top_h.stl) 
-* [switch_h.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/switch_h.stl) 
-* [bottom_h.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/bottom_h.stl) 
-* [cover_h.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/cover_h.stl)
-* [assembled_h.stl](https://github.com/cypnk/Portable-Computer-Shell/blob/master/assembled_h.stl) 
-
 To ensure proper scaling before printing, make sure the switch cutout size is exactly 14 x 14mm. The rest of the enclosure should proportionally match after that. To ensure better stability and sturdy typing feel, the switch plate can be laser cut in ABS or similar material instead of 3D printing.
 
 The bottom layer has pathways for connecting to batteries in the side compartments as well as an entry into the keyboard well. There is an additional cutout to wire up to the cover and there are weep holes to prevent retention of any spilled liquids. The pathways to the main compartment can be sealed with silicone to prevent ingress of moisture from the keyboard well.
@@ -31,15 +24,6 @@ Screws used to attach all three bottom layers must be tall enough to reach the t
 ![Bottom view](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots3.png)
 
 ![All plates in exploded view](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots4.png)
-
-
-![Exterior view handle variant](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots5.png)
-
-![Directly under the top layer handle variant](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots6.png)
-
-![Bottom view handle variant](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots7.png)
-
-![All plates in exploded view handle variant](https://github.com/cypnk/Portable-Computer-Shell/blob/master/screenshots8.png)
 
 One possible layout which can be used with this keyboard
 ![Generic keyboard layout](https://github.com/cypnk/Portable-Computer-Shell/blob/master/genericlayout.png)
